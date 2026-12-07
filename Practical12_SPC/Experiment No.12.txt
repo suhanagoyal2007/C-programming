@@ -1,0 +1,16 @@
+                                                         Experiment No.12
+
+1. Aim
+To write a C program to check whether a given number is an Armstrong number or not using a for loop.
+2. Concepts Used
+•	for loop
+•	if-else statement
+•	Modulus operator (%)
+•	Division operator (/)
+•	Variables and arithmetic operations
+Armstrong Number: A number is called an Armstrong number if the sum of its digits, each raised to the power of the total number of digits, is equal to the original number.
+Example: 153 has three digits.
+\[ 1^3+5^3+3^3=1+125+27=153 \]
+Therefore, 153 is an Armstrong number.
+
+

@@ -1,0 +1,14 @@
+                                                         Experiment No.3
+1. Aim
+To write a C program using preprocessor directives and macros. Use #include to include the standard input/output library and #define to create constants. Also, demonstrate the use and effect of comments in a C program.
+2. Concepts Used
+1. Preprocessor Directives: These are instructions processed before the actual compilation of a C program. They begin with the # symbol.
+2. #include: It is used to include header files in a program.
+•	Example: #include <stdio.h>
+3. #define: It is used to define macros or symbolic constants.
+•	Example: #define PI 3.14
+4. Macros: Macros are names that represent fixed values or code fragments. They are replaced by their defined values before compilation.
+5. Comments: Comments explain the program and improve readability. They are ignored by the compiler.
+•	Single-line comment: //
+•	Multi-line comment: /* ... */
+6. printf(): It displays output on the screen.

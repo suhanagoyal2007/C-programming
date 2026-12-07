@@ -1,0 +1,67 @@
+                                                     Experiment No.7
+1. Aim
+To write a C program to perform different types of operations, including arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations, and display their results clearly.
+
+
+2. Concepts Used:
+
+
+1. Arithmetic Operators
+These operators perform mathematical calculations.
+Operator	Meaning	Example
++	Addition	10 + 5 = 15
+-	Subtraction	10 - 5 = 5
+*	Multiplication	10 * 5 = 50
+/	Division	10 / 5 = 2
+%	Modulus	10 % 3 = 1
+2. Relational Operators
+These operators compare two values and return either 1 (true) or 0 (false).
+Operator	Meaning
+==	Equal to
+!=	Not equal to
+>	Greater than
+<	Less than
+>=	Greater than or equal to
+<=	Less than or equal to
+3. Logical Operators
+These operators combine or reverse conditions.
+| Operator | Meaning |
+|---|---|
+| && | Logical AND |
+| || | Logical OR |
+| ! | Logical NOT |
+4. Assignment Operators
+These operators assign or update values in variables.
+Operator	Example	Meaning
+=	a = 10	Assign 10 to a
++=	a += 5	a = a + 5
+-=	a -= 5	a = a - 5
+*=	a *= 5	a = a * 5
+/=	a /= 5	a = a / 5
+%=	a %= 3	a = a % 3
+5. Increment and Decrement Operators
+•	++ increases a variable's value by 1.
+•	-- decreases a variable's value by 1.
+•	Prefix (++a): Changes the value before using it.
+•	Postfix (a++): Uses the value first, then changes it.
+6. Bitwise Operators
+These operators perform operations on individual bits of integer values.
+| Operator | Meaning |
+|---|---|
+| & | Bitwise AND |
+| | | Bitwise OR |
+| ^ | Bitwise XOR |
+| ~ | Bitwise NOT |
+| << | Left shift |
+| >> | Right shift |
+
+
+
+
+
+
+
+
+
+
+

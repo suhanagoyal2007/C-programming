@@ -1,0 +1,12 @@
+                                                         Experiment No.17
+
+
+Aim
+To write a C program to print a multiplication table pattern from 1 to 6 using nested for loops.
+Concepts Used
+1.	Nested For Loop: Used to print rows and columns of the multiplication table.
+2.	Outer For Loop: Controls the number of rows (1 to 6).
+3.	Inner For Loop: Controls the number of columns (1 to 6).
+4.	Multiplication Operator (*): Used to calculate the product of row and column numbers.
+5.	Printf() Function: Used to display the multiplication table in a proper format.
+

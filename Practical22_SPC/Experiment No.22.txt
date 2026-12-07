@@ -1,0 +1,13 @@
+                                                         Experiment No.22
+
+Aim:
+To write a C program to store students' marks in a one-dimensional array and calculate the total, average, highest, and lowest marks. Also, perform matrix addition using a two-dimensional array.
+
+Concepts Used:
+1.	Arrays: Used to store multiple student marks in a single variable.
+2.	One-Dimensional Array: Used to store and access students' marks.
+3.	Two-Dimensional Array: Used to store elements of matrices in rows and columns.
+4.	For Loop: Used to accept, process, and display array elements.
+5.	Conditional Statements (if): Used to find the highest and lowest marks.
+6.	Arithmetic Operations: Used to calculate total, average, and matrix addition.
+7.	Nested Loops: Used to perform matrix addition.

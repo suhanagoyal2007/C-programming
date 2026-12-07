@@ -1,0 +1,5 @@
+                                                         Experiment No.16
+Aim: Write a program to print the following patterns: (a) left-aligned triangle of stars, (b) right-aligned triangle of stars (6 rows each).
+
+Concept Used: Nested for loops: outer loop for rows, inner loops for spaces and stars.
+

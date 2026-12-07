@@ -1,0 +1,11 @@
+Experiment No.23
+
+Aim
+To write a C program to find and display all duplicate elements in an array of integers.
+
+Concepts Used:
+1.	Arrays: Used to store multiple integer values.
+2.	For Loop: Used to traverse the array elements.
+3.	Nested For Loop: Used to compare each element with the remaining elements.
+4.	If Statement: Used to check whether an element is repeated.
+5.	Break Statement: Used to avoid printing the same duplicate element multiple times.

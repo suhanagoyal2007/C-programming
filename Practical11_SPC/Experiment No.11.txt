@@ -1,0 +1,17 @@
+                                                         Experiment No.11
+
+1. Aim
+To write a C program using a while loop to calculate and display the sum of the first N natural numbers, where N is entered by the user.
+2. Concepts Used
+1.	While Loop: A while loop is used to execute a block of statements repeatedly as long as the given condition is true.
+Syntax:
+while (condition)
+{
+    // Statements
+}
+2.	Variables: Variables are used to store the input number, loop counter, and sum.
+3.	User Input (scanf()): Used to accept the value of N from the user.
+4.	Accumulator: The sum variable stores the total of all natural numbers.
+5.	Increment Operator (++): Increases the loop counter by 1 during each iteration.
+
+

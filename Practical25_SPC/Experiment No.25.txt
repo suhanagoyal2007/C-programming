@@ -1,0 +1,12 @@
+                                                         Experiment No.25
+
+Aim
+To write and execute a C program to find the transpose of a matrix using a two-dimensional array.
+
+Concepts Used:
+1.	Two-Dimensional Array: Used to store matrix elements in rows and columns.
+2.	For Loop: Used to access and display matrix elements.
+3.	Nested For Loop: Used to traverse rows and columns of the matrix.
+4.	Transpose of Matrix: Interchanges the rows and columns of a matrix.
+5.	Array Indexing: Used to interchange matrix elements using a[j][i].
+6.	User Input: Used to accept matrix elements using scanf().

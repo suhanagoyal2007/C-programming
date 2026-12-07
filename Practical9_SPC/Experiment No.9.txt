@@ -1,0 +1,20 @@
+                                                         Experiment No.9
+
+1. Aim
+To write a C program to evaluate the following mathematical equations using arithmetic operators and mathematical functions.
+1.	\(V = u + at\)
+2.	\(S = ut + \frac{1}{2}at^2\)
+3.	\(T = 2a + \sqrt{b} + 9c\)
+4.	\(H = \sqrt{b^2 + p^2}\)
+2. Concepts Used
+1. Variables: Used to store values such as u, a, t, b, c, and p.
+2. Data Type (float): Used to store decimal values.
+3. Arithmetic Operators:
+•	+ Addition
+•	* Multiplication
+•	/ Division
+4. Power Function (pow()): Used to calculate the power of a number.
+5. Square Root Function (sqrt()): Used to calculate the square root of a number.
+6. Math Header File: #include <math.h> provides mathematical functions such as sqrt() and pow().
+7. Input and Output: scanf() accepts values from the user, and printf() displays results.
+ 

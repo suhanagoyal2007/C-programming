@@ -1,0 +1,32 @@
+
+                                                         Experiment No.18
+
+(a)Aim
+To write a C program to print the first 10 numbers of the Fibonacci series using a for loop.
+
+Concepts Used:
+1.Fibonacci Series: Each number is the sum of the previous two numbers.
+2.For Loop: Used to generate the first 10 Fibonacci numbers.
+3.Variables: Used to store the first, second and next terms.
+4.Addition Operator (+): Used to calculate the next term.
+5.Assignment Operator (=): Used to update the Fibonacci numbers.
+
+(b) C Program to Find the Sum of Even Numbers Till N
+Aim
+To write a C program to calculate the sum of all even numbers from 1 to N using a for loop.
+Concepts Used
+1.	For Loop: Used to iterate from 1 to N.
+2.	If Statement: Used to check whether a number is even.
+3.	Modulo Operator (%): Used to check divisibility by 2.
+4.	Addition Operator (+): Used to calculate the sum of even numbers.
+5.	Accumulator Variable: Used to store the total sum.
+
+ (c) C Program to Use Break, Continue and Goto Statements in a Loop
+Aim
+To write a C program to demonstrate the use of break, continue and goto statements in a loop.
+Concepts Used
+1.	Break Statement: Terminates the loop immediately when a particular condition is satisfied.
+2.	Continue Statement: Skips the current iteration and moves to the next iteration.
+3.	Goto Statement: Transfers program control to a labelled statement.
+4.	For Loop: Used to execute statements repeatedly.
+5.	Conditional Statement (if): Used to check the conditions for break and continue.
