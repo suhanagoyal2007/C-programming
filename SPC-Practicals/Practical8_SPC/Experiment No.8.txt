@@ -1,0 +1,40 @@
+                                                     Experiment No.8
+
+ 1.Aim:To write a C program using the ternary operator to find the maximum of three numbers. Also, demonstrate type casting between int, float, and char data types.
+2. Concepts Used
+1. Ternary Operator (?:)
+The ternary operator is a conditional operator used as a shorter alternative to an if-else statement.
+Syntax:
+condition ? expression1 : expression2;
+•	If the condition is true, expression1 is executed.
+•	If the condition is false, expression2 is executed.
+Example:
+max = (a > b) ? a : b;
+2. Finding Maximum of Three Numbers
+We can use nested ternary operators to compare three numbers.
+max = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);
+This compares the three numbers and stores the largest value in max.
+3. Type Casting
+Type casting means converting one data type into another data type.
+There are two types:
+A. Implicit Type Casting
+The compiler automatically converts one data type into another.
+Example:
+int a = 10;
+float b = a;
+Here, integer 10 is automatically converted into float 10.0.
+B. Explicit Type Casting
+The programmer manually converts one data type into another using the casting operator.
+Example:
+float x = 12.75;
+int y = (int)x;
+Here, 12.75 is converted into 12. The decimal part is removed.
+
+
+
+
+
+
+
+
+

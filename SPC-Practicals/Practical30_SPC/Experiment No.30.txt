@@ -1,0 +1,16 @@
+                                                     Experiment No.30
+
+Aim
+To write and execute a menu-driven C program to demonstrate the use of built-in string functions such as strlen(), strcat(), strcpy(), strcmp(), and strrev().
+
+Concepts Used
+1.Strings: Used to store a sequence of characters.
+2.String Library (string.h): Used to access predefined string functions.
+3.strlen(): Calculates the length of a string.
+4.strcat(): Joins two strings into one string.
+5.strcpy(): Copies one string into another string.
+6.strcmp(): Compares two strings.
+7.strrev(): Reverses a string (available in some compilers, but not part of standard C).
+8.Switch Case: Used to create a menu-driven program.
+9.Do-While Loop: Used to display the menu repeatedly.
+10.User Input: Used to accept strings from the user.

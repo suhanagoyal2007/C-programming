@@ -1,0 +1,13 @@
+                                                         Experiment No.26
+
+Aim
+To write and execute a C program using structures to store the details of multiple students in an array and display their information.
+
+Concepts Used:
+1.	Structure (struct): Used to group different types of data under one name.
+2.	Array of Structures: Used to store details of multiple students.
+3.	Data Types: Used to store student information such as roll number, name, and marks.
+4.	For Loop: Used to accept and display multiple students' details.
+5.	Structure Members: Accessed using the dot (.) operator.
+6.	Input and Output Functions: Used scanf() and printf() to read and display student details.
+

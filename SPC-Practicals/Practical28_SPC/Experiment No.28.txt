@@ -1,0 +1,11 @@
+                                                             Experiment No.28
+
+Aim
+To write and execute a C program to add two complex numbers using the concept of structures.
+Concepts Used
+1.	Structure (struct): Used to group real and imaginary parts of a complex number.
+2.	Structure Variables: Used to store two complex numbers and their sum.
+3.	User Input (scanf()): Used to accept real and imaginary parts.
+4.	Arithmetic Operations: Used to add the real and imaginary parts separately.
+5.	Structure Members: Accessed using the dot (.) operator.
+6.	Output Function (printf()): Used to display the resultant complex number.

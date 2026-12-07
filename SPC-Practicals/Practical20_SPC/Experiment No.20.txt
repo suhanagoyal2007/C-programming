@@ -1,0 +1,37 @@
+                                                         Experiment No.20
+(a) C Program to Calculate Factorial Using User-Defined Function
+Aim
+To write a C program to calculate the factorial of a given number using a user-defined function.
+
+Concepts Used:
+
+1.	User-Defined Function: A function named factorial() is created to calculate the factorial.
+2.	Function Calling: The main function calls the factorial function.
+3.	For Loop: Used to multiply numbers from 1 to the given number.
+4.	Return Statement: Used to return the calculated factorial.
+5.	Accumulator Variable: Used to store the factorial result.
+
+
+(b) C Program to Check Prime Number Using User-Defined Function
+Aim:
+To write a C program to check whether a given number is prime or not using a user-defined function.
+Concepts Used:
+
+1.	User-Defined Function: A function named isPrime() is created to check prime numbers.
+2.	For Loop: Used to check divisibility of the given number.
+3.	If-Else Statement: Used to determine whether the number is prime or not.
+4.	Modulo Operator (%): Used to check whether a number is divisible by another number.
+5.	Return Statement: Returns 1 if the number is prime and 0 if it is not prime.
+
+
+(c) C Program to Swap Two Numbers Using User-Defined Function
+Aim:
+To write a C program to swap two numbers using a user-defined function and pointers.
+
+Concepts Used:
+User-Defined Function: A function named swap() is created to exchange two numbers.
+Pointers: Used to access and modify the original values of variables.
+Call by Reference: Addresses of variables are passed to the function.
+Temporary Variable: Used to store one value temporarily during swapping.
+Function Calling: The main function calls the swap function.
+

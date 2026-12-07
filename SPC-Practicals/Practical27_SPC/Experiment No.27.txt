@@ -1,0 +1,12 @@
+                                                              Experiment No.27
+
+Aim
+To write and execute a C program to add two distances given in feet and inches using the concept of structures.
+
+Concepts Used:
+1.Structure (struct): Used to group feet and inches into a single data type.
+2.Structure Variables: Used to store two different distances.
+3.User Input (scanf()): Used to accept feet and inches from the user.
+4.Arithmetic Operations: Used to add two distances.
+5.Conditional Statement (if): Used to convert inches into feet when the total inches are 12 or more.
+6.Structure Members: Accessed using the dot (.) operator.

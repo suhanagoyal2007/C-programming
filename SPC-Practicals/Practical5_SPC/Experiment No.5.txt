@@ -1,0 +1,19 @@
+                                                           Experiment No.5
+1. Aim
+To write a C program to declare variables of different data types (int, float, char) and constants, assign values, and display them. Also, understand variable naming conventions and scope in C.
+2. Concepts Used
+1. Variables: Variables are named memory locations used to store data whose values can change during program execution.
+2. Data Types:
+•	int: Stores integer values, such as 10 or 25.
+•	float: Stores decimal values, such as 85.5 or 12.75.
+•	char: Stores a single character, such as 'A' or 'B'.
+3. Constants: Constants are fixed values that cannot be changed during program execution. The const keyword is used to declare constants.
+4. Variable Naming Conventions:
+•	Names can contain letters, digits, and underscores.
+•	Names cannot begin with a digit.
+•	Spaces are not allowed.
+•	C keywords cannot be used as variable names.
+•	Variable names are case-sensitive.
+5. Scope of Variables: Scope determines where a variable can be accessed.
+•	Local variable: Declared inside a function or block.
+•	Global variable: Declared outside all functions and accessible throughout the file after its declaration.

@@ -1,0 +1,11 @@
+Experiment No. 2.
+Aim: Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+Concept Used: 1. Header File (stdio.h): It is a standard input/output header file that allows us to use functions like printf() and scanf().
+2. main() Function: The main() function is the starting point of every C program. Program execution begins from this function.
+3. printf() Function: It is used to display output on the screen.
+4. Comments: Comments are used to explain the code. They are ignored by the compiler.
+•	Single-line comment: //
+•	Multi-line comment: /* ... */
+5. Semicolon (;): Every C statement generally ends with a semicolon.
+6. Curly Braces ({ }): They define the beginning and end of a function or block of code.
+7. Return Statement: return 0; indicates that the program has executed successfully.

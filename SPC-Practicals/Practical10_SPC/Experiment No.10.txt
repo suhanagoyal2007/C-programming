@@ -1,0 +1,57 @@
+                                                         Experiment No.10
+1. Aim
+To write a C program that calculates a student's grade based on marks using if-else and else-if ladder statements. Also, implement a switch-case statement to display remarks according to the grade obtained.
+
+2. Concepts Used
+1. If-Else Statement
+The if-else statement is used to make decisions based on conditions.
+Syntax:
+if (condition)
+{
+    // Executes if condition is true
+}
+else
+{
+    // Executes if condition is false
+}
+2. Else-If Ladder
+The else-if ladder is used when multiple conditions need to be checked.
+Example:
+if (marks >= 90)
+    grade = 'A';
+else if (marks >= 75)
+    grade = 'B';
+else if (marks >= 60)
+    grade = 'C';
+else
+    grade = 'F';
+3. Switch-Case Statement
+The switch-case statement is used to execute different blocks of code depending on the value of a variable.
+Syntax:
+switch (grade)
+{
+    case 'A':
+        printf("Excellent");
+        break;
+
+    case 'B':
+        printf("Very Good");
+        break;
+
+    default:
+        printf("Needs Improvement");
+}
+•	case: Defines a possible value.
+•	break: Terminates the switch statement.
+•	default: Executes when no case matches.
+3. Grade Calculation Criteria
+The following grading system will be used:
+Marks	Grade	Remarks
+90–100	A	Excellent
+80–89	B	Very Good
+70–79	C	Good
+60–69	D	Satisfactory
+40–59	E	Pass
+Below 40	F	Fail
+
+

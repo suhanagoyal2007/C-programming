@@ -1,0 +1,19 @@
+                                                         Experiment No.6
+
+1. Aim
+To write a C program that demonstrates different data types and type modifiers. To display the memory size of variables using the sizeof() operator and perform basic arithmetic operations.
+2. Concepts Used
+1. Data Types
+Data types specify the type of data a variable can store.
+•	int: Stores integer values, such as 10, 20, and 50.
+•	float: Stores decimal values, such as 12.5 and 45.6.
+•	double: Stores decimal values with higher precision than float.
+•	char: Stores a single character, such as 'A' or 'B'.
+2. Type Modifiers
+Type modifiers change the size or range of basic data types.
+•	short: Used to reduce the storage size of an integer.
+•	long: Used to increase the storage size or range.
+•	signed: Stores both positive and negative values.
+•	unsigned: Stores only non-negative values.
+3. sizeof() Operator
+The sizeof() operator is used to determine the memory occupied by a variable or data type in bytes.

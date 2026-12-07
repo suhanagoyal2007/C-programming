@@ -1,0 +1,12 @@
+                                                               Experiment No.21
+
+Aim:
+To write and execute a C program to demonstrate the use of different storage classes: auto, static, register, and extern.
+
+Concepts Used:
+1.	Auto: Used for local variables. Its lifetime is limited to the execution of the block.
+2.	Static: Retains its value between function calls and exists throughout program execution.
+3.	Register: Requests the compiler to store a variable in a CPU register for faster access.
+4.	Extern: Used to access a global variable declared outside the function.
+5.	Functions: Used to demonstrate different storage classes separately.
+6.	Loops: Used to print values using a register variable.
